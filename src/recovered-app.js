@@ -15096,9 +15096,9 @@ const fE = [{
     image: "/assets/experience-blue-enigma.png",
     color: "#65e7ff",
     eyebrow: "AGENTIC AI · PRICING INTELLIGENCE",
-    summary: "Building production AI systems for hospitality, finance, and operational decision-making.",
-    points: ["Rebuilt hotel dynamic pricing beyond the previous 70% accuracy baseline using demand, occupancy, booking, and market signals.", "Built an AI hotel assistant for recommendations, governed actions, reports, media, and voice workflows.", "Created BlueLedger document intelligence, BlueTrack experiment tracking, and automated model delivery with monitoring."],
-    stack: ["Python", "LLMs", "RAG", "MLOps", "FastAPI"]
+    summary: "Building production AI systems for hotel operations, booking calls, pricing, and financial workflows.",
+    points: ["Voice agent: worked on a WebRTC and Pipecat hotel calling flow with speech recognition and booking tool calls. Designed memory around caller intent, backend state, and what the agent had confirmed aloud.", "Tested stay changes, language switching, tool-call races, and booking recovery; tracked open questions around idempotency and retaining booking references for amendments.", "AHOS: designed PMS watchers, a mother router, and specialist suggestion bots for arrivals, rooms, housekeeping, and other hotel operations, with attention to stale state and duplicate events.", "Dynamic pricing: reworked the hybrid architecture, prepared booking and occupancy signals, trained and validated models, and deployed scheduled inference with price guardrails.", "Maintained production ML pipelines and CI/CD with Jenkins and Docker; also worked on an AI accounting intelligence service and supporting product services."],
+    stack: ["Python", "WebRTC", "Pipecat", "LLMs", "MLOps", "Jenkins", "Docker"]
   }],
   oE = [{
     index: "01",
