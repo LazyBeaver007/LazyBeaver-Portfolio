@@ -25,4 +25,3 @@ The existing public deployment is at <https://lazybeaver-portfolio.vercel.app>. 
 - `public/assets/` - original game-inspired imagery and characters
 
 `src/recovered-app.js` and `src/styles.css` remain as an archive of the previous version. The page now loads `app.js` and `new.css`.
-
